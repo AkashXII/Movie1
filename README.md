@@ -7,7 +7,7 @@
 ## Features
 
 1. **Trending Movies**  
-   - Displays a list of currently trending movies (customizable number of items).  
+   - Displays a list of currently trending movies.
    - Shows movie posters, titles, release dates, and ratings.
 
 2. **Movie Search**  
