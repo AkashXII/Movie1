@@ -13,6 +13,7 @@
 2. **Movie Search**  
    - Search for movies by name.  
    - Displays search results in real-time.
+   - Debounce
 
 
 
@@ -23,7 +24,7 @@
 - **Frontend:** React.js, HTML, Tailwind CSS 
 - **API:** The Movie Database (TMDb) 
 - **State Management:** React hooks (`useState`, `useEffect`)
-- **Debounce  
+  
 
 ---
 
